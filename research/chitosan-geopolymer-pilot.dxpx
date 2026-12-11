@@ -1,0 +1,166 @@
+<!DOCTYPE DEXXMLDoc SYSTEM "DEXXMLDoc.DTD">
+<DEXXMLDoc name="Zero-clinker chitosan concrete pilot">
+<designInfo studyType="Factorial" studySubType="Randomized" designType="Factorial" noOfRuns="12" noOfFactors="1" noOfResponses="4">
+<designNotes>Compare chitosan dose groups against a zero-chitosan alkali-activated concrete control.
+Proposed pilot. Confirm the factor window and laboratory methods before use.
+Keep the clinker-free precursor blend, alkali dose, silicate modulus, aggregate grading, effective water and curing regime fixed.
+Use a documented chitosan grade and dry solids content. Check dispersion and setting in the actual activator first.
+The zero-dose run uses the same base matrix. If a carrier is used, account for its water and chemistry. Include a carrier-matched zero-dose control.
+Mix all dose groups independently in each casting-day block. Randomise their order. Cubes and crack specimens from a batch are subsamples.
+Crack specimens at a fixed age using the approved geometry and initial-width window. Record calibrated baseline widths and matched points during healing.
+Measure surface closure and water-flow recovery separately. Compare uncracked companion strength and reserve matched specimens if the tests are incompatible.</designNotes>
+</designInfo>
+<blockInfo>
+<block code="0" name="Casting day 1" />
+<block code="1" name="Casting day 2" />
+<block code="2" name="Casting day 3" />
+</blockInfo>
+<factorInfo>
+<factor id="A" name="Chitosan dosage" unit="% of dry precursor mass" type="Categoric">
+<categoric noOfLevels="4" contrasts="Nominal">
+<level name="0" />
+<level name="0.1" />
+<level name="0.3" />
+<level name="0.5" />
+</categoric>
+</factor>
+</factorInfo>
+<constraintInfo />
+<responseInfo>
+<response id="1" name="Slump" unit="mm" type="Normal" format="General" modelBase="Factorial" stdDevSource="ANOVA" stdDev="Missing" />
+<response id="2" name="Compressive strength at 28 days" unit="MPa" type="Normal" format="General" modelBase="Factorial" stdDevSource="ANOVA" stdDev="Missing" />
+<response id="3" name="Crack closure after 28 days of healing" unit="%" type="Normal" format="General" modelBase="Factorial" stdDevSource="ANOVA" stdDev="Missing" />
+<response id="4" name="Water-flow recovery after 28 days of healing" unit="%" type="Normal" format="General" modelBase="Factorial" stdDevSource="ANOVA" stdDev="Missing" />
+</responseInfo>
+<guiState>
+<designLayout>
+<visibleColumns>
+<column type="stdorder">
+<width>45</width>
+</column>
+<column type="runorder">
+<width>45</width>
+</column>
+<column type="block">
+<width>105</width>
+</column>
+<column type="factor" id="A">
+<width>180</width>
+</column>
+<column type="response" id="1">
+<width>240</width>
+</column>
+<column type="response" id="2">
+<width>240</width>
+</column>
+<column type="response" id="3">
+<width>240</width>
+</column>
+<column type="response" id="4">
+<width>240</width>
+</column>
+</visibleColumns>
+</designLayout>
+</guiState>
+<designModel terms="2">
+<designTerm id="0" coef="1" term="Intercept" />
+<designTerm id="1" coef="1" term="A" />
+</designModel>
+<run stdNo="3" dsnId="4" runNo="1" blockNo="0" blockName="Casting day 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.3</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="2" dsnId="3" runNo="2" blockNo="0" blockName="Casting day 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.1</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="4" dsnId="5" runNo="3" blockNo="0" blockName="Casting day 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.5</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="1" dsnId="2" runNo="4" blockNo="0" blockName="Casting day 1" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="Zero chitosan control" rowStatus="Normal">
+<facActual id="A">0</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="8" dsnId="5" runNo="5" blockNo="1" blockName="Casting day 2" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.5</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="7" dsnId="4" runNo="6" blockNo="1" blockName="Casting day 2" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.3</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="5" dsnId="2" runNo="7" blockNo="1" blockName="Casting day 2" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="Zero chitosan control" rowStatus="Normal">
+<facActual id="A">0</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="6" dsnId="3" runNo="8" blockNo="1" blockName="Casting day 2" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.1</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="10" dsnId="3" runNo="9" blockNo="2" blockName="Casting day 3" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.1</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="12" dsnId="5" runNo="10" blockNo="2" blockName="Casting day 3" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.5</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="11" dsnId="4" runNo="11" blockNo="2" blockName="Casting day 3" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="" rowStatus="Normal">
+<facActual id="A">0.3</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<run stdNo="9" dsnId="2" runNo="12" blockNo="2" blockName="Casting day 3" pointId="11" pointName="Factorial" buildPointId="5" buildPointName="NA" note="Zero chitosan control" rowStatus="Normal">
+<facActual id="A">0</facActual>
+<resVal id="1">Missing</resVal>
+<resVal id="2">Missing</resVal>
+<resVal id="3">Missing</resVal>
+<resVal id="4">Missing</resVal>
+</run>
+<responseModel id="1">
+<transform id="0" name="None" />
+</responseModel>
+<responseModel id="2">
+<transform id="0" name="None" />
+</responseModel>
+<responseModel id="3">
+<transform id="0" name="None" />
+</responseModel>
+<responseModel id="4">
+<transform id="0" name="None" />
+</responseModel>
+<buildInfo noOfReplicates="3" buildTime="0" />
+</DEXXMLDoc>

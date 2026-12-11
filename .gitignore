@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.next-check/
+.next-preview*/
+*.tsbuildinfo
+.env*
+!.env.example
+.lab/
+__pycache__/
+*.pyc
+next-env.d.ts

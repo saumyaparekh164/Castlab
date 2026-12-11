@@ -1,0 +1,21 @@
+[data-theme=dark] .sidebar{background:#0d0d0f}
+[data-theme=dark] .topbar,[data-theme=dark] .mobile-stage-nav{background:#0e0e11}
+[data-theme=dark] .brand-icon{background:#4557eb;box-shadow:0 3px 8px #0005}
+[data-theme=dark] .button.primary{background:#4355e8;border-color:#6574fa}
+[data-theme=dark] .button.primary:hover{background:#3145d8;border-color:#8894ff}
+[data-theme=dark] .button.secondary{border-color:#41414a}
+[data-theme=dark] .button.secondary:hover{border-color:var(--blue)}
+[data-theme=dark] .hero{background:#111114;border:1px solid #303038}
+[data-theme=dark] .hero-image{background:linear-gradient(103deg,#131316 0%,#131316 32%,#131316ed 45%,#1313163d 74%,#13131614 100%),url('/concrete-lab.webp') right 52% / 69% auto no-repeat,#131316}
+[data-theme=dark] .hero-label{background:#242630;border-color:#464858;color:#e4e7f3}
+[data-theme=dark] .hero-meta,[data-theme=dark] .hero-batches{color:#e2e3ed}
+[data-theme=dark] .hero-button{background:#edeeff;border-color:#fff;color:#20297a}
+[data-theme=dark] .hero-button:hover{background:#fff}
+[data-theme=dark] .hero-team{background:#141419e8;border-color:#ffffff45}
+[data-theme=dark] .demo-photo span{background:#151518e8}
+[data-theme=dark] dialog::backdrop{background:#000a}
+[data-theme=dark] .point{box-shadow:0 0 0 1px #a2a2b6}
+[data-theme=dark] input,[data-theme=dark] select,[data-theme=dark] textarea{border-color:#41414a}
+[data-theme=dark] .stage-trigger.present{box-shadow:inset 0 0 0 1px #2b2b35}
+@media(max-width:1200px){[data-theme=dark] .hero-image{background-size:auto,75% auto}}
+@media(max-width:700px){[data-theme=dark] .hero-image{background:linear-gradient(104deg,#131316 0%,#131316ec 42%,#131316b3 66%,#13131652 100%),url('/concrete-lab.webp') right center / auto 100% no-repeat,#131316}}
